@@ -1,0 +1,7 @@
+streamlit==1.69.0
+groq==1.7.0
+fastembed==0.10.0
+faiss-cpu
+pdfplumber
+python-docx==1.2.0
+numpy
